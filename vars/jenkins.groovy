@@ -1,3 +1,3 @@
-dnf call (){
+def call (){
   echo "hello jenkins"
 }
